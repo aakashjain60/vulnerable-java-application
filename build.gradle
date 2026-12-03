@@ -15,6 +15,23 @@ repositories {
     mavenCentral()
 }
 
+dependencyLocking {
+    lockAllConfigurations()
+}
+
+configurations {
+    scaTestFixtures
+    spring41ScaTestFixtures
+}
+
+configurations.named('spring41ScaTestFixtures') {
+    resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'org.springframework') {
+            details.useVersion '4.1.1.RELEASE'
+        }
+    }
+}
+
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
@@ -23,6 +40,36 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
     compileOnly 'org.projectlombok:lombok:1.18.48'
     annotationProcessor 'org.projectlombok:lombok:1.18.48'
+
+    // Intentionally vulnerable SCA fixtures; this configuration is not on any application classpath.
+    scaTestFixtures 'org.apache.logging.log4j:log4j-core:2.15.0' // CVE-2021-45046
+    scaTestFixtures('org.apache.logging.log4j:log4j-api:2.15.0') {
+        version {
+            strictly '2.15.0'
+        }
+    }
+    scaTestFixtures 'org.apache.struts:struts2-core:2.5.8' // CVE-2017-5638
+    scaTestFixtures 'org.springframework.cloud:spring-cloud-gateway-server:3.1.0' // CVE-2022-22947
+    spring41ScaTestFixtures('org.springframework:spring-webmvc:4.1.1.RELEASE') {
+        version {
+            strictly '4.1.1.RELEASE'
+        }
+    }
+    spring41ScaTestFixtures('org.springframework:spring-messaging:4.1.1.RELEASE') {
+        version {
+            strictly '4.1.1.RELEASE'
+        }
+    }
+    spring41ScaTestFixtures('org.springframework:spring-web:4.1.1.RELEASE') {
+        version {
+            strictly '4.1.1.RELEASE'
+        }
+    }
+    spring41ScaTestFixtures('org.springframework:spring-expression:4.1.1.RELEASE') {
+        version {
+            strictly '4.1.1.RELEASE'
+        }
+    }
 }
 
 tasks.named('test') {
