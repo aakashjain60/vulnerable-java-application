@@ -1,0 +1,102 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:8b8b2cd9-4d1f-4e79-9c31-815d08c3383f",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "domain-tester-service-security-fixture",
+      "version": "1.0.0"
+    },
+    "properties": [
+      {
+        "name": "fixture.status",
+        "value": "synthetic-test-data-not-a-project-dependency"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework.security/spring-security-web@7.1.2",
+      "group": "org.springframework.security",
+      "name": "spring-security-web",
+      "version": "7.1.2",
+      "purl": "pkg:maven/org.springframework.security/spring-security-web@7.1.2",
+      "description": "Synthetic SCA fixture component; this artifact is not declared or used by the application."
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2026-59330",
+      "source": {
+        "name": "Spring",
+        "url": "https://spring.io/security/cve-2026-59330"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "WebAuthn signature counter check fails to detect cloned authenticators when the application uses Webauthn4JRelyingPartyOperations.",
+      "recommendation": "Upgrade Spring Security 7.1.x to 7.1.3 or 7.0.x to 7.0.9.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework.security/spring-security-web@7.1.2",
+          "versions": [
+            {
+              "version": "7.1.2",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "CVE-2026-59330",
+          "source": {
+            "name": "Spring",
+            "url": "https://spring.io/security/cve-2026-59330"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59273",
+      "source": {
+        "name": "Spring",
+        "url": "https://spring.io/security/cve-2026-59273"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "ELRequestMatcher can evaluate untrusted SpEL under an unrestricted context when application data binding reaches the matcher, potentially allowing remote code execution.",
+      "recommendation": "Upgrade Spring Security 7.1.x to 7.1.3 or 7.0.x to 7.0.9.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework.security/spring-security-web@7.1.2",
+          "versions": [
+            {
+              "version": "7.1.2",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "CVE-2026-59273",
+          "source": {
+            "name": "Spring",
+            "url": "https://spring.io/security/cve-2026-59273"
+          }
+        }
+      ]
+    }
+  ]
+}

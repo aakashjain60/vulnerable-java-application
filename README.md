@@ -28,6 +28,19 @@ You can then access the web application at http://127.0.0.1:8000
 
 ## Exploitation
 
+### Spring Boot lab endpoints
+
+This application intentionally exposes Spring Boot-specific test surfaces:
+
+- `/actuator` lists exposed Actuator endpoints.
+- `/actuator/env`, `/actuator/heapdump`, and `/actuator/shutdown` are enabled.
+- `/h2-console` is enabled for the in-memory H2 database.
+- `/api/user/name` evaluates the `name` field with Spring SpEL.
+- `/functionRouter` evaluates the `spring.cloud.function.routing-expression` header.
+- `/jolokia` and `/jolokia/list` are exposed as lab MBean surfaces.
+
+Run this application only on an isolated local network or private VPC.
+
 ### Server-side request vulnerability
 
 1. Browse to http://127.0.0.1:8000/website.html

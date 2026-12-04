@@ -1,0 +1,479 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:9c70708a-a3f5-4e8d-a615-7f5668d5c242",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "domain-tester-service-user-supplied-security-test-fixture",
+      "version": "1.0.0"
+    },
+    "properties": [
+      {
+        "name": "fixture.status",
+        "value": "synthetic-test-data-not-a-project-dependency"
+      },
+      {
+        "name": "findings.verification",
+        "value": "CVE-to-version applicability and severity are user-supplied and have not been independently verified"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+      "group": "org.springframework",
+      "name": "spring-webmvc",
+      "version": "4.1.1.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+      "description": "Isolated SCA test component; not a service runtime dependency. CVE applicability is unverified."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-messaging@4.1.1.RELEASE",
+      "group": "org.springframework",
+      "name": "spring-messaging",
+      "version": "4.1.1.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-messaging@4.1.1.RELEASE",
+      "description": "Isolated SCA test component; not a service runtime dependency. CVE applicability is unverified."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@4.1.1.RELEASE",
+      "group": "org.springframework",
+      "name": "spring-web",
+      "version": "4.1.1.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-web@4.1.1.RELEASE",
+      "description": "Isolated SCA test component; not a service runtime dependency. CVE applicability is unverified."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@4.1.1.RELEASE",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "4.1.1.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-expression@4.1.1.RELEASE",
+      "description": "Isolated SCA test component; not a service runtime dependency. CVE applicability is unverified."
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:generic/openjdk@21.0.12.1",
+      "name": "OpenJDK",
+      "version": "21.0.12.1",
+      "purl": "pkg:generic/openjdk@21.0.12.1",
+      "description": "Synthetic JDK scan target based on the locally used validation runtime; not an application-bundled runtime. CVE applicability is unverified."
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2022-22965",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "critical",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring4Shell finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-1270",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "critical",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring Messaging finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-messaging@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2016-1000027",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "critical",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring HTTP Invoker deserialization finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-20863",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring Expression Language denial-of-service finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2022-22950",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided SpEL denial-of-service finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-1275",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring MVC directory traversal finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-1271",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring forwarded-header/address-spoofing finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2014-3625",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided Spring URL-sanitization finding. Applicability to Spring Framework 4.1.1.RELEASE is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@4.1.1.RELEASE",
+          "versions": [
+            {
+              "version": "4.1.1.RELEASE",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-114938",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "critical",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK HotSpot finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-114820",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK security finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91403",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK certificate trust finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-22021",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JSSE denial-of-service finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-53057",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK memory-handling finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-50106",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK integer-handling finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-21210",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "high",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK memory-safety finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-21147",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK memory-safety finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-20945",
+      "source": {
+        "name": "User-provided vulnerability list"
+      },
+      "ratings": [
+        {
+          "severity": "medium",
+          "method": "other"
+        }
+      ],
+      "description": "User-provided JDK memory-safety finding. Applicability to the synthetic OpenJDK 21.0.12.1 component is unverified; this is synthetic SCA fixture data.",
+      "affects": [
+        {
+          "ref": "pkg:generic/openjdk@21.0.12.1",
+          "versions": [
+            {
+              "version": "21.0.12.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
